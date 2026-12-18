@@ -1,6 +1,6 @@
 1.制作アプリのタイトル
 MY PLAY LIST
-
+https://ggg-nin.sakura.ne.jp/gs-php01-kadai/index.html
 
 
 2.制作アプリの説明
