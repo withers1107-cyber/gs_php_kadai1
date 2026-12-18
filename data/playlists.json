@@ -1,0 +1,35 @@
+{
+    "d12bbc6b263fbc9b4b5d2ad58551e5cd40cd2d9401cd9b3155833487e0532f77": [
+        {
+            "id": "79d66d4d03be010d",
+            "name": "マイプレイリスト",
+            "memo": "ベースのお気に入り",
+            "tracks": [
+                {
+                    "id": "1672728686",
+                    "title": "Fly Me To The Moon (feat. Kenny Burrell)",
+                    "artist": "レイ・ブラウン・トリオ",
+                    "genre": "ジャズ",
+                    "artwork": "https:\/\/is1-ssl.mzstatic.com\/image\/thumb\/Music126\/v4\/f8\/eb\/1c\/f8eb1cdc-9e19-96be-ec0e-42788426addd\/22CRGIM34978.rgb.jpg\/300x300bb.jpg",
+                    "preview": "https:\/\/audio-ssl.itunes.apple.com\/itunes-assets\/AudioPreview116\/v4\/a5\/4c\/94\/a54c94b6-9338-6382-6ebb-58b0637a2333\/mzaf_1407410675240417991.plus.aac.p.m4a"
+                },
+                {
+                    "id": "1670513958",
+                    "title": "I Thought About You (feat. Diana Krall)",
+                    "artist": "レイ・ブラウン・トリオ",
+                    "genre": "ジャズ",
+                    "artwork": "https:\/\/is1-ssl.mzstatic.com\/image\/thumb\/Music116\/v4\/33\/40\/2f\/33402f3b-4a47-bfd2-802d-7fe9cca7b1f7\/22CRGIM35388.rgb.jpg\/300x300bb.jpg",
+                    "preview": "https:\/\/audio-ssl.itunes.apple.com\/itunes-assets\/AudioPreview211\/v4\/47\/85\/4c\/47854c78-9a50-2fd7-4eec-84da15a5afe3\/mzaf_11941685331922646680.plus.aac.p.m4a"
+                },
+                {
+                    "id": "1651495911",
+                    "title": "Seven Steps To Heaven (feat. Ulf Wakenius)",
+                    "artist": "レイ・ブラウン・トリオ",
+                    "genre": "ジャズ",
+                    "artwork": "https:\/\/is1-ssl.mzstatic.com\/image\/thumb\/Music122\/v4\/07\/f8\/00\/07f80008-17c1-d6cf-4ea7-3751cf309942\/22CRGIM34798.rgb.jpg\/300x300bb.jpg",
+                    "preview": "https:\/\/audio-ssl.itunes.apple.com\/itunes-assets\/AudioPreview122\/v4\/d1\/8d\/a2\/d18da2de-1670-f83d-bc27-486ca72a5792\/mzaf_5625218576913320705.plus.aac.p.m4a"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MY PLAY LIST</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>MY PLAY LIST</h1>
+  <p class="subtitle">ジャンル・気分・シチュエーションやキーワードから曲を検索できます。</p>
+  <main class="genre-search">
+    <h2>ジャンルから曲を検索</h2>
+    <form onsubmit="searchMusic(event)">
+      <select id="genre-input" aria-label="音楽ジャンル">
+        <option value="j-pop">J-Pop</option><option value="pop">Pop</option><option value="rock">Rock</option>
+        <option value="hip-hop">Hip-Hop / Rap</option><option value="r&b">R&amp;B / Soul</option><option value="electronic">Electronic / Dance</option>
+        <option value="jazz">Jazz</option><option value="classical">Classical</option><option value="anime">Anime</option>
+        <option value="country">Country</option><option value="reggae">Reggae</option><option value="folk">Folk</option>
+      </select>
+      <select id="mood-input" aria-label="気分">
+        <option value="">気分を選択（任意）</option><option value="happy uplifting">楽しい・明るい</option>
+        <option value="calm relaxing">落ち着きたい</option><option value="sad emotional">悲しい・しんみり</option>
+        <option value="energetic">元気を出したい</option><option value="romantic love">ロマンチック</option>
+        <option value="nostalgic">懐かしい気分</option><option value="dreamy">夢見心地</option>
+      </select>
+      <select id="situation-input" aria-label="シチュエーション">
+        <option value="">シチュエーションを選択（任意）</option><option value="workout exercise">運動・トレーニング</option>
+        <option value="study focus">勉強・集中</option><option value="sleep">寝る前</option>
+        <option value="commute">通学・通勤</option><option value="driving road trip">ドライブ</option>
+        <option value="party dance">パーティー</option><option value="rainy day">雨の日</option>
+        <option value="morning">朝の時間</option>
+      </select>
+      <input id="music-query" type="search" placeholder="曲名・アーティスト名（任意）">
+      <button id="search-button" type="submit">曲を検索</button>
+    </form>
+    <div class="genre-summary" id="genre-summary" aria-live="polite"></div>
+    <p id="message" aria-live="polite"></p>
+    <div class="tracks-grid" id="genre-tracks"></div>
+    <section class="history">
+      <section class="playlist-section">
+        <h2>プレイリスト</h2>
+        <form class="playlist-form" id="create-playlist-form">
+          <input id="playlist-name" type="text" maxlength="50" placeholder="プレイリスト名" required>
+          <textarea id="playlist-memo" maxlength="1000" placeholder="プレイリストのメモ（任意）"></textarea>
+          <select id="played-track-input" aria-label="再生履歴から曲を選択">
+            <option value="">再生履歴から曲を追加（任意）</option>
+          </select>
+          <button type="submit">プレイリストを作成</button>
+        </form>
+        <div id="playlist-list"></div>
+      </section>
+      <div class="history-heading">
+        <h2>自分の再生履歴</h2>
+      </div>
+      <div id="play-history"></div>
+    </section>
+  </main>
+<script src="script.js" defer></script>
+</body>
+</html>

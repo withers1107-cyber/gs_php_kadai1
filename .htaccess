@@ -1,0 +1,3 @@
+<FilesMatch "^(play_history|playlists|track_play_counts|genre_search_counts|mood_search_counts|situation_search_counts)\.json$">
+    Require all denied
+</FilesMatch>

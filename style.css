@@ -1,0 +1,302 @@
+/* 全体の色、幅、文字の基本設定 */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+  background: #0d0d12;
+  color: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+}
+
+h1 {
+  margin-bottom: 6px;
+  text-align: center;
+  font-size: 26px;
+}
+
+.subtitle {
+  margin-bottom: 24px;
+  color: #9999aa;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* 検索フォームと入力欄 */
+.genre-search {
+  padding: 22px;
+  background: #16161f;
+  border: 1px solid #2e2e3e;
+  border-radius: 18px;
+}
+
+.genre-search h2 {
+  margin: 0 0 14px;
+  font-size: 18px;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+input,
+select,
+textarea {
+  flex: 1;
+  min-width: 180px;
+  padding: 12px;
+  background: #0d0d12;
+  border: 1px solid #3a3a4e;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 15px;
+}
+
+textarea {
+  min-height: 82px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+button {
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 10px;
+  background: #00d9e8;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+/* 検索結果のカードとジャンル別集計 */
+.genre-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.genre-chip {
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #22222e;
+  color: #ddd;
+  font-size: 13px;
+}
+
+.tracks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.track-card {
+  min-width: 0;
+  padding: 16px;
+  background: #0d0d12;
+  border: 1px solid #252532;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.track-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.track-title {
+  margin-top: 12px;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+.track-artist {
+  margin: 5px 0 10px;
+  color: #9999aa;
+  font-size: 13px;
+}
+
+.play-count {
+  margin: 0 0 8px;
+  color: #00d9e8;
+  font-size: 13px;
+}
+
+/* 再生履歴の表示 */
+.history {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #2e2e3e;
+}
+
+.history h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+.history-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.history-item button,
+.playlist-form button,
+.track-actions button,
+.playlist-track button {
+  padding: 7px 10px;
+  font-size: 12px;
+}
+
+.history-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #252532;
+}
+
+.history-item img {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.history-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.history-info strong,
+.history-info small {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.history-info small {
+  margin-top: 4px;
+  color: #9999aa;
+}
+
+/* プレイリスト作成フォーム、メモ、曲一覧 */
+.playlist-form {
+  margin: 12px 0 18px;
+}
+
+.playlist-form input {
+  min-width: 150px;
+}
+
+.playlist-section {
+  margin-top: 22px;
+}
+
+.playlist-card {
+  margin-top: 12px;
+  padding: 14px;
+  background: #101018;
+  border: 1px solid #2e2e3e;
+  border-radius: 12px;
+}
+
+.playlist-card h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+.playlist-memo-details {
+  margin: 8px 0 12px;
+  color: #bbb;
+}
+
+.playlist-memo-details summary {
+  color: #00d9e8;
+  cursor: pointer;
+}
+
+.playlist-memo {
+  margin: 8px 0 0;
+  color: #aaa;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.playlist-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.playlist-heading > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.playlist-heading button {
+  padding: 8px 12px;
+  font-size: 13px;
+}
+
+.playlist-track {
+  padding: 6px 0;
+  color: #ccc;
+  font-size: 14px;
+}
+
+.playlist-track-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0;
+  border-top: 1px solid #252532;
+}
+
+.playlist-track-title {
+  flex: 1;
+  min-width: 150px;
+}
+
+.playlist-track-row audio {
+  max-width: 240px;
+}
+
+.track-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.track-actions select {
+  min-width: 0;
+  padding: 8px;
+}
+
+/* 試聴プレイヤーとメッセージ表示 */
+audio {
+  width: 100%;
+  height: 34px;
+}
+
+#message {
+  color: #bbb;
+}
