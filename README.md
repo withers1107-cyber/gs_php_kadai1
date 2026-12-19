@@ -46,6 +46,8 @@ MY PLAY LIST
 
 • JSONファイルへの直接アクセス制限: .htaccess の <FilesMatch> と正規表現を使用し、保存用JSONファイル6種に対するブラウザからの直接アクセスをすべて遮断（Require all denied / 403 Forbidden）しています。
 • XSS対策: フロントエンドでのHTML生成時に innerHTML を使わず、document.createElement と textContent を徹底しています。
+
+
 gs-php01-kadai/
 ├── index.html                      # メイン画面（検索・プレイリスト・履歴UI）
 ├── style.css                       # スタイルシート
@@ -53,6 +55,8 @@ gs-php01-kadai/
 ├── vote.php                        # API連携・集計・JSON読み書き処理
 ├── .htaccess                       # JSONファイル直アクセス禁止設定
 └── *.json                          # 各種保存データ（自動生成・非公開）
+
+
 
 5. 今後の課題・次回トライしたいこと
 
