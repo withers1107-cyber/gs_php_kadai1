@@ -12,7 +12,7 @@ https://ggg-nin.sakura.ne.jp/gs-php01-kadai/index.html
 
 主な機能
 
-アップルミュージックのAPIから曲とジャケットを呼び出して30秒再生できます。
+iTunes Search APIから曲とジャケットを呼び出して30秒再生できます。
 
 4.次回トライしたいこと
 
