@@ -1,7 +1,7 @@
 
 MY PLAY LIST
 
-デモURL: MY PLAY LIST
+デモURL: https://ggg-nin.sakura.ne.jp/gs-php01-kadai/index.html
 
 1. アプリの概要・制作背景
 
